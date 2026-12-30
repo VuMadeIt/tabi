@@ -11,7 +11,9 @@
 - **Live showcase → https://hack-the-6ix.netlify.app/**
 - **Devpost → https://devpost.com/software/a-nhsi8g**
 
-Built at **Hack the 6ix**. Base44 and Phoebe track winners!
+Built at **Hack the 6ix** 2026 by Alexander Gu, Kaamil Mirza, Lucas Vu and Ryan Chang. Won two tracks: Base44 Venture Creation and Best Use of AI by Phoebe.
+
+[![tests](https://github.com/VuMadeIt/tabi/actions/workflows/tabi-tests.yml/badge.svg)](https://github.com/VuMadeIt/tabi/actions/workflows/tabi-tests.yml)
 
 ---
 
